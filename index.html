@@ -43,7 +43,7 @@ body{
   position:relative;z-index:1;overflow:hidden;
 }
 header{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-h1{margin:0;font-family:var(--head);font-weight:400;font-size:clamp(2.3rem,10.5vw,3.1rem);color:var(--yel);line-height:1;letter-spacing:.02em;text-shadow:0 0 14px #f4d35e55;animation:write 1.8s ease-out both}
+h1{margin:0;font-family:var(--head);font-weight:400;font-size:clamp(1.7rem,7.2vw,2.2rem);color:var(--yel);line-height:1;letter-spacing:.02em;text-shadow:0 0 14px #f4d35e55;animation:write 1.8s ease-out both}
 h1::after{content:"";display:block;height:8px;width:75%;margin-top:8px;background:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='8'%3E%3Cpath d='M0 4Q10 0 20 4T40 4' fill='none' stroke='%23f4d35e' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x}
 .sub{margin:12px 0 16px;color:var(--dim);font-size:1.02rem;line-height:1.45}
 .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
@@ -86,7 +86,7 @@ body.end .board{box-shadow:0 0 60px #f4d35e55,inset 0 0 40px #0008}
 
 /* BOTOL: area tekan dan tahan */
 .flask{
-  display:block;width:190px;max-width:100%;margin:6px auto 0;overflow:visible;
+  display:block;width:150px;max-width:100%;margin:-10px auto 0;overflow:visible;
   cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;
   -webkit-tap-highlight-color:transparent;outline:none;
   transition:filter .3s,transform .15s;
@@ -132,7 +132,7 @@ body.end .board{box-shadow:0 0 60px #f4d35e55,inset 0 0 40px #0008}
   .sub{font-size:1.08rem;line-height:1.55}
   .lab{padding:18px;margin-top:20px}
   .lab h2{font-size:1.9rem}
-  .flask{width:210px}
+  .flask{width:170px}
   .tray{margin-left:-20px;margin-right:-20px;margin-bottom:-30px}
 }
 /* LAPTOP / DESKTOP */
@@ -146,7 +146,7 @@ body.end .board{box-shadow:0 0 60px #f4d35e55,inset 0 0 40px #0008}
 @media (max-width:599px){
   body{padding:18px 16px;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
   .board{max-width:460px;border-width:9px;padding:19px 12px 23px}
-  h1{font-size:clamp(2.1rem,9vw,2.8rem)}
+  h1{font-size:clamp(1.5rem,6.4vw,1.9rem)}
   .sub{margin:13px 0 17px;font-size:.94rem;line-height:1.55}
   .grid{gap:5px}
   .c i{font-size:.58rem;top:3px;left:4px}
@@ -159,14 +159,14 @@ body.end .board{box-shadow:0 0 60px #f4d35e55,inset 0 0 40px #0008}
   #lh{font-size:.88rem}
   #pr{font-size:1.02rem;line-height:1.55}
   #bw{font-size:1.12rem;line-height:1.5}
-  .flask{width:170px}
+  .flask{width:135px}
   .tray{margin-left:-12px;margin-right:-12px;margin-bottom:-23px}
 }
 /* HP KECIL */
 @media (max-width:380px){
   body{padding:14px 12px}
   .board{border-width:8px;padding:16px 10px 21px}
-  h1{font-size:2.05rem}
+  h1{font-size:1.4rem}
   .sub{font-size:.87rem;line-height:1.5}
   .grid{gap:4px}
   .c b{font-size:1.35rem}
@@ -174,7 +174,7 @@ body.end .board{box-shadow:0 0 60px #f4d35e55,inset 0 0 40px #0008}
   .c i{font-size:.53rem}
   .lab{padding:10px}
   .lab h2{font-size:1.4rem}
-  .flask{width:150px}
+  .flask{width:120px}
   .tray{margin-left:-10px;margin-right:-10px;margin-bottom:-21px}
 }
 /* HP LAYAR TINGGI / LEBAR */
